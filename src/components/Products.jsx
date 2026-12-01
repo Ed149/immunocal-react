@@ -1,5 +1,6 @@
 import { useRef, useState } from 'react';
 import { PRODUCTS } from '../data/products';
+import { SITE } from '../data/site';
 import CompareTable from './CompareTable';
 import Reveal from './Reveal';
 import Synergy from './Synergy';
@@ -25,6 +26,7 @@ function ProductPanel({ product: p }) {
         <div className="ideal">🎯<span><b>Ideal para:</b> {p.idealFor}</span></div>
         <div className="p-ctas">
           <WaButton message={p.message}>{p.cta}</WaButton>
+
         </div>
       </div>
     </article>
@@ -77,6 +79,14 @@ export default function Products() {
 
         {/* key fuerza el re-montaje para repetir la animación al cambiar de pestaña */}
         <ProductPanel key={PRODUCTS[active].id} product={PRODUCTS[active]} />
+
+        <Reveal className="shop-strip">
+          <p>
+            ¿Ya sabes cuál es el mejor para ti? Compra directo en mi tienda Immunotec.
+            <small>Paquetes y precios oficiales · Pago seguro en immunotec.com</small>
+          </p>
+          <a className="btn btn-shop" href={SITE.shopUrl} target="_blank" rel="noopener noreferrer">🛒 Ir a la tienda ↗</a>
+        </Reveal>
 
         <CompareTable />
         <Synergy />

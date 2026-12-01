@@ -2,9 +2,12 @@
 export const SITE = {
   consultant: 'Jesus Vazquez',
   role: 'Consultor Independiente Immunotec',
-  phone: '527821407982', // formato internacional sin "+" ni espacios (para wa.me y tel:)
-  phoneDisplay: '+52 782 140 7982',
-  officialUrl: 'https://www.immunotec.com/es-MX',
+  phone: '528911230872', // formato internacional sin "+" ni espacios (para wa.me y tel:)
+  phoneDisplay: '+52 891 123 0872',
+  email: 'inmunocaljvs@gmail.com',
+  shopUrl: 'https://www.immunotec.com/JesusVazquez21/enrollment/packs', // tienda personal del consultor
+  officialUrl: 'https://www.immunotec.com/JesusVazquez21',
+  officialLabel: 'immunotec.com/JesusVazquez21',
   testimonialsUrl: 'https://www.immunotec.com/es-MX/testimonial',
 };
 
@@ -15,6 +18,8 @@ export const waLink = (message) =>
   `https://wa.me/${SITE.phone}?text=${encodeURIComponent(message)}`;
 
 export const telLink = `tel:+${SITE.phone}`;
+
+export const mailLink = `mailto:${SITE.email}`;
 
 export const NAV_LINKS = [
   { href: '#glutation', label: 'Glutatión' },

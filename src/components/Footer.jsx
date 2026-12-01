@@ -1,4 +1,4 @@
-import { SITE, telLink } from '../data/site';
+import { SITE, mailLink, telLink } from '../data/site';
 import Brand from './Brand';
 
 export default function Footer() {
@@ -11,7 +11,11 @@ export default function Footer() {
           <div>
             WhatsApp / Tel: <a href={telLink}>{SITE.phoneDisplay}</a>
             <br />
-            Página oficial: <a href={SITE.officialUrl} target="_blank" rel="noopener noreferrer">immunotec.com/es-MX</a>
+            Correo: <a href={mailLink}>{SITE.email}</a>
+            <br />
+            Tienda: <a href={SITE.shopUrl} target="_blank" rel="noopener noreferrer">Comprar en línea ↗</a>
+            <br />
+            Página oficial: <a href={SITE.officialUrl} target="_blank" rel="noopener noreferrer">{SITE.officialLabel}</a>
             <br />
             🇲🇽 🇺🇸 🇨🇦 · ¡Tu salud es primero!
           </div>

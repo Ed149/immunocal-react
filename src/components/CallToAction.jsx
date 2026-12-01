@@ -1,5 +1,5 @@
 import { PERKS } from '../data/content';
-import { firstName } from '../data/site';
+import { SITE, firstName, mailLink } from '../data/site';
 import Reveal from './Reveal';
 import { WaButton } from './WhatsApp';
 
@@ -14,7 +14,11 @@ export default function CallToAction() {
             <WaButton message="quiero asesoría personalizada sobre Immunocal" iconFill="var(--wa)">
               Hablar con {firstName}
             </WaButton>
-            <p className="note">Respondo personalmente · Sin compromiso</p>
+            <a className="btn btn-shop" href={SITE.shopUrl} target="_blank" rel="noopener noreferrer">🛒 Comprar en línea ↗</a>
+            <p className="note">
+              Respondo personalmente · Sin compromiso · o escríbeme a{' '}
+              <a href={mailLink} style={{ color: '#fff', fontWeight: 700 }}>{SITE.email}</a>
+            </p>
           </div>
           <ul className="perks">
             {PERKS.map((p) => <li key={p}>{p}</li>)}

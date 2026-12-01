@@ -1,4 +1,4 @@
-import { SITE, telLink } from '../data/site';
+import { SITE, mailLink, telLink } from '../data/site';
 import Reveal from './Reveal';
 
 const linkStyle = { color: 'var(--blue)', fontWeight: 700 };
@@ -10,7 +10,7 @@ const FAQS = [
   { q: '¿Reemplaza mi tratamiento médico?', a: 'No. Immunocal es un suplemento alimenticio y no sustituye ningún tratamiento. Consulta siempre a tu médico, sobre todo si tienes una condición de salud o tomas medicamentos.' },
   { q: '¿Dónde encuentro más información oficial?', a: (
     <>Puedes consultar fichas técnicas, ingredientes y estudios en la página oficial de Immunotec:{' '}
-      <a href={SITE.officialUrl} target="_blank" rel="noopener noreferrer" style={linkStyle}>immunotec.com/es-MX</a>.</>
+      <a href={SITE.officialUrl} target="_blank" rel="noopener noreferrer" style={linkStyle}>{SITE.officialLabel}</a>.</>
   ) },
   { q: '¿Cómo hago mi pedido y a dónde envían?', a: 'Escríbeme por WhatsApp, te asesoro y te comparto el precio preferente. Atiendo en México, Estados Unidos y Canadá con envío a domicilio.' },
 ];
@@ -25,6 +25,8 @@ export default function Faq() {
           <p className="lead">¿No encuentras tu respuesta? Escríbeme y te oriento personalmente.</p>
           <p style={{ marginTop: 18, fontSize: '.95rem', color: 'var(--muted)' }}>
             📞 <a href={telLink} style={{ fontWeight: 700, color: 'var(--ink)' }}>{SITE.phoneDisplay}</a>
+            <br />
+            ✉️ <a href={mailLink} style={{ fontWeight: 700, color: 'var(--ink)' }}>{SITE.email}</a>
             <br />
             🔗 Más información en la{' '}
             <a href={SITE.officialUrl} target="_blank" rel="noopener noreferrer" style={linkStyle}>página oficial de Immunotec</a>
