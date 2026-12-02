@@ -6,8 +6,8 @@ export const SITE = {
   phoneDisplay: '+52 891 123 0872',
   email: 'inmunocaljvs@gmail.com',
   shopUrl: 'https://www.immunotec.com/JesusVazquez21/enrollment/packs', // tienda personal del consultor
-  officialUrl: 'https://www.immunotec.com/JesusVazquez21',
-  officialLabel: 'immunotec.com/JesusVazquez21',
+  officialUrl: 'https://www.immunotec.com/es-MX/jesusvazquez21', // sitio oficial de Immunotec con el código de Jesus
+  officialLabel: 'immunotec.com/es-MX/jesusvazquez21',
   testimonialsUrl: 'https://www.immunotec.com/es-MX/testimonial',
 };
 

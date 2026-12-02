@@ -15,7 +15,7 @@ export default function Footer() {
             <br />
             Tienda: <a href={SITE.shopUrl} target="_blank" rel="noopener noreferrer">Comprar en línea ↗</a>
             <br />
-            Página oficial: <a href={SITE.officialUrl} target="_blank" rel="noopener noreferrer">{SITE.officialLabel}</a>
+            Sitio oficial: <a href={SITE.officialUrl} target="_blank" rel="noopener noreferrer">{SITE.officialLabel}</a>
             <br />
             🇲🇽 🇺🇸 🇨🇦 · ¡Tu salud es primero!
           </div>

@@ -9,7 +9,7 @@ const FAQS = [
   { q: '¿Puedo combinar los tres productos?', a: 'Sí. Están diseñados para trabajar juntos: Immunocal produce, Platinum protege y Optimizer activa.' },
   { q: '¿Reemplaza mi tratamiento médico?', a: 'No. Immunocal es un suplemento alimenticio y no sustituye ningún tratamiento. Consulta siempre a tu médico, sobre todo si tienes una condición de salud o tomas medicamentos.' },
   { q: '¿Dónde encuentro más información oficial?', a: (
-    <>Puedes consultar fichas técnicas, ingredientes y estudios en la página oficial de Immunotec:{' '}
+    <>Puedes consultar fichas técnicas, ingredientes y estudios en el sitio oficial de Immunotec:{' '}
       <a href={SITE.officialUrl} target="_blank" rel="noopener noreferrer" style={linkStyle}>{SITE.officialLabel}</a>.</>
   ) },
   { q: '¿Cómo hago mi pedido y a dónde envían?', a: 'Escríbeme por WhatsApp, te asesoro y te comparto el precio preferente. Atiendo en México, Estados Unidos y Canadá con envío a domicilio.' },
@@ -28,8 +28,8 @@ export default function Faq() {
             <br />
             ✉️ <a href={mailLink} style={{ fontWeight: 700, color: 'var(--ink)' }}>{SITE.email}</a>
             <br />
-            🔗 Más información en la{' '}
-            <a href={SITE.officialUrl} target="_blank" rel="noopener noreferrer" style={linkStyle}>página oficial de Immunotec</a>
+            🔗 Más información en el{' '}
+            <a href={SITE.officialUrl} target="_blank" rel="noopener noreferrer" style={linkStyle}>sitio oficial de Immunotec</a>
           </p>
         </Reveal>
         <Reveal>
